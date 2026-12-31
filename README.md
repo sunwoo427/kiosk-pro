@@ -213,6 +213,6 @@ npm run start --workspace=kiosk-app
 
 ## 기여자
 
-| [![sunwoo427](https://github.com/sunwoo427.png?size=80)](https://github.com/sunwoo427) |
-| :---: |
-| [황선우 · sunwoo427](https://github.com/sunwoo427) |
+| [![philip107-jo](https://github.com/philip107-jo.png?size=80)](https://github.com/philip107-jo) | [![sunwoo427](https://github.com/sunwoo427.png?size=80)](https://github.com/sunwoo427) | [![ssh09140](https://github.com/ssh09140.png?size=80)](https://github.com/ssh09140) |
+| :---: | :---: | :---: |
+| [philip107-jo](https://github.com/philip107-jo) | [황선우 · sunwoo427](https://github.com/sunwoo427) | [ssh09140](https://github.com/ssh09140) |
